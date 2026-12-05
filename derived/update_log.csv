@@ -1,0 +1,37 @@
+Quantity,Item,Previous,Current
+Admission: Y_s,S1,4.158795345653662,4.177960301163586
+Admission: f_s,S1,0.7213627386438447,0.7180537352555701
+Admission: Y_s,S2,6.286105407255304,6.324435318275154
+Admission: f_s,S2,0.6363240418118468,0.6324675324675325
+Admission: Y_s,S6,8.145106091718,8.164271047227926
+Admission: f_s,S6,0.736638655462185,0.7349094567404427
+Admission: Y_s,S7,4.887063655030801,4.906228610540725
+Admission: f_s,S7,1.0231092436974791,1.0191127232142858
+Admission: f_s,ST1,,
+Probabilities: p_s,S1,0.0914590386503072,0.0911885434180938
+Probabilities: p_s,S2,0.0806772820614498,0.0803196059197755
+Probabilities: p_s,S3,0.0975280575017579,0.0976877216209559
+Probabilities: p_s,S4,0.3716593892718476,0.3722678364259261
+Probabilities: p_s,S5,0.0975280575017579,0.0976877216209559
+Probabilities: p_s,S6,0.0933958182923137,0.0933291195546688
+Probabilities: p_s,S7,0.1297164142948801,0.1294212400074509
+Probabilities: p_s,S8,0.0126786474752285,0.0126994038107242
+Probabilities: p_s,S9,0.025357294950457,0.0253988076214485
+Probabilities: p_s,ST1,,
+Historical_Stats: p50,Current Weekly Hospitalization Rate (per 100k),0.865,0.87
+Historical_Stats: p90,Current Weekly Hospitalization Rate (per 100k),4.713,4.698
+Historical_Stats: p50,Current ICU Share of Hospitalized (%),15.2,15.23
+Historical_Stats: p90,Current ICU Share of Hospitalized (%),20.69,20.714
+Historical_Stats: p90,Current Test Positivity (%),12.880000000000008,12.960000000000004
+Historical_Stats: p90,Current ED Visit Share (%),2.3020000000000027,2.31
+Historical_Stats: p50,Hospitalization Surge Velocity (%),-3.623188405797089,-2.966101694915248
+Historical_Stats: p90,Hospitalization Surge Velocity (%),54.7910447761194,54.47761194029849
+Historical_Stats: p50,Current Pediatric Hospitalization Rate <5 (per 100k),1.3,1.32
+Historical_Stats: p90,Current Pediatric Hospitalization Rate <5 (per 100k),8.55,8.442000000000005
+Historical_Stats: p50,Current Geriatric Hospitalization Rate 75+ (per 100k),3.93,3.94
+Historical_Stats: p90,Current Geriatric Hospitalization Rate 75+ (per 100k),19.370000000000005,19.29
+Final_Expected: Overall Rank,Respiratory Syncytial Virus (RSV),2.0,1.0
+Final_Expected: Overall Rank,COVID-19,3.0,2.0
+Final_Expected: Tier,Influenza,1.0,2.0
+Final_Expected: Overall Rank,Influenza,1.0,3.0
+Final_Expected: Tier,Meningococcal Disease (Meningitis),2.0,3.0

@@ -1,0 +1,33 @@
+Disease,Baseline tier,Classification,Triggers (scenario: displacement),Exposure E,Instability I,Agent
+Influenza,1,Scenario sensitive,S2: +2; S5: +1; S6: +3; S7: +1,0.4007576871028512,0.6677355321319645,A1
+Meningococcal Disease (Meningitis),1,Robust priority,none,0.0,0.0,A1
+COVID-19,2,Scenario sensitive,S1: -1; S6: +1; S7: +1,0.31393890298021354,0.31393890298021354,A1
+Respiratory Syncytial Virus (RSV),2,Robust priority,none,0.0,0.0,A1
+COVID-19,1,Scenario sensitive,S1: +1,0.09118854341809382,0.09118854341809382,A2
+Respiratory Syncytial Virus (RSV),1,Scenario sensitive,S1: +2,0.09118854341809382,0.18237708683618764,A2
+Influenza,1,Robust priority,none,0.0,0.0,A2
+Meningococcal Disease (Meningitis),2,Scenario sensitive,S1: +2,0.09118854341809382,0.18237708683618764,A2
+Respiratory Syncytial Virus (RSV),1,Scenario sensitive,S1: +1; S2: +1,0.1715081493378694,0.1715081493378694,A3
+Meningococcal Disease (Meningitis),1,Scenario sensitive,S1: +2,0.09118854341809382,0.18237708683618764,A3
+Influenza,2,Scenario sensitive,S1: -1; S2: +1,0.1715081493378694,0.1715081493378694,A3
+COVID-19,3,Scenario sensitive,S1: +1; S2: +1,0.1715081493378694,0.1715081493378694,A3
+Respiratory Syncytial Virus (RSV),1,Scenario sensitive,S7: +2,0.1294212400074509,0.2588424800149018,A4
+Meningococcal Disease (Meningitis),1,Scenario sensitive,S6: +1,0.09332911955466881,0.09332911955466881,A4
+Influenza,2,Scenario sensitive,S6: +1,0.09332911955466881,0.09332911955466881,A4
+COVID-19,3,Scenario sensitive,S6: +1; S7: +1,0.2227503595621197,0.2227503595621197,A4
+Meningococcal Disease (Meningitis),1,Robust priority,none,0.0,0.0,A5
+Influenza,2,Robust priority,none,0.0,0.0,A5
+Respiratory Syncytial Virus (RSV),3,Robust priority,none,0.0,0.0,A5
+COVID-19,4,Robust priority,none,0.0,0.0,A5
+Respiratory Syncytial Virus (RSV),1,Scenario sensitive,S6: +2,0.09332911955466881,0.18665823910933763,A6
+Influenza,1,Scenario sensitive,S7: +1,0.1294212400074509,0.1294212400074509,A6
+COVID-19,2,Scenario sensitive,S2: +1; S7: +1,0.20974084592722647,0.20974084592722647,A6
+Meningococcal Disease (Meningitis),3,Scenario sensitive,S2: -1; S5: -1; S6: +1; S7: -1,0.4007576871028512,0.4007576871028512,A6
+COVID-19,1,Robust priority,none,0.0,0.0,A7
+Influenza,1,Robust priority,none,0.0,0.0,A7
+Respiratory Syncytial Virus (RSV),1,Robust priority,none,0.0,0.0,A7
+Meningococcal Disease (Meningitis),2,Robust priority,none,0.0,0.0,A7
+COVID-19,1,Robust priority,none,0.0,0.0,A8
+Influenza,2,Robust priority,none,0.0,0.0,A8
+Respiratory Syncytial Virus (RSV),3,Robust priority,none,0.0,0.0,A8
+Meningococcal Disease (Meningitis),4,Robust priority,none,0.0,0.0,A8

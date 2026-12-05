@@ -1,0 +1,9 @@
+criterion,p25,p50,p75,p90,n,window_start,reference_week
+Current Weekly Hospitalization Rate (per 100k),0.23,0.87,2.3075,4.6979999999999995,534,2023-05-11,2026-11-21
+"Peak Weekly Hospitalization Rate, 52 Weeks (per 100k)",3.62,6.42,12.59,16.46,509,2023-05-11,2026-11-21
+Current ICU Share of Hospitalized (%),13.355,15.23,18.475,20.714000000000002,527,2023-05-11,2026-11-21
+Current Test Positivity (%),0.9,3.5,7.6,12.960000000000003,555,2023-05-11,2026-11-21
+Current ED Visit Share (%),0.14,0.39,0.905,2.31,555,2023-05-11,2026-11-21
+Hospitalization Surge Velocity (%),-20.0,-2.9661016949152477,25.708502024291484,54.47761194029849,501,2023-05-11,2026-11-21
+Current Pediatric Hospitalization Rate <5 (per 100k),0.68,1.32,2.94,8.442000000000005,407,2023-05-11,2026-11-21
+Current Geriatric Hospitalization Rate 75+ (per 100k),1.22,3.94,9.98,19.29,333,2023-05-11,2026-11-21

@@ -1,0 +1,11 @@
+Scenario ID,Name,weighted,n_s,Y_s,f_s,frequency source,v_s,v source,h_s,h source,pi_s,p_s
+S1,Dual winter respiratory wave (tripledemic),True,3.0,4.177960301163586,0.7180537352555701,computed from the weekly series,0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.1148885976408912,0.09118854341809382
+S2,Hospital surge and inpatient strain,True,4.0,6.324435318275154,0.6324675324675325,computed from the weekly series,0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.10119480519480518,0.08031960591977558
+S3,Off season COVID resurgence,True,4.0,5.2,0.7692307692307692,registry,0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.12307692307692306,0.09768772162095592
+S4,Acute outbreak velocity,True,5.0,1.7056810403832992,2.9313804173354736,computed from the weekly series,0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.4690208667736757,0.37226783642592615
+S5,"Pediatric surge, RSV led",True,3.0,3.9,0.7692307692307693,registry,0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.12307692307692307,0.09768772162095593
+S6,Geriatric severe season,True,6.0,8.164271047227926,0.7349094567404427,computed from the weekly series,0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.11758551307847082,0.09332911955466881
+S7,Invasive meningococcal activity surge,True,5.0,4.906228610540725,1.0191127232142858,computed from the weekly series,0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.1630580357142857,0.1294212400074509
+S8,Immune evasion or vaccine mismatch,True,1.0,10.0,0.1,registry (event catalog),0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.016,0.012699403810724272
+S9,Antimicrobial resistance advisory,True,2.0,10.0,0.2,registry (event catalog),0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),0.032,0.025398807621448544
+ST1,Economic and cost burden lens,False,0.0,0.0,,registry (event catalog),0.39999999999999997,default (Moderate),0.39999999999999997,default (Moderate),,

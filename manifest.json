@@ -1,0 +1,107 @@
+{
+  "generated_utc": "2026-12-05 21:20 UTC",
+  "code_commit": "cf5f0b3",
+  "overall_status": "Healthy",
+  "files": {
+    "CDC Epidemic Trends and Rt.parquet": {
+      "sha256": "4d22538591cabf4a44c1a14beb36a842d483aaef0cd80d9971a2b0e0150a6242",
+      "bytes": 251948
+    },
+    "CDC Wastewater Data for SARS-Co.parquet": {
+      "sha256": "0d9764b985c3944bf436b810a75b8aa9b3316fd4fc7dc6a8fd023fedbd61b8e8",
+      "bytes": 2600420
+    },
+    "NNDSS Weekly Data.parquet": {
+      "sha256": "66f2ceef7cd6806f13a517404c68c8ce149469748959bd3f85c562379e332e85",
+      "bytes": 635952
+    },
+    "NSSP Emergency Department Visit.parquet": {
+      "sha256": "28727f4f352b03f070c8f2f2fa1c0fdcb9357222afd3d98da908eb2055b2db2d",
+      "bytes": 167051
+    },
+    "Percent of Tests Positive for V.parquet": {
+      "sha256": "3383badee1677dd571b0109870d2380a9a381bd28c0d0809c4bd5e45f6b19461",
+      "bytes": 5661
+    },
+    "RESP-NET Rates and Clinical Dat.parquet": {
+      "sha256": "1565536f61c56acd96306ca88e37ce6a63e1ad35d2a739d7981311ca4eec1bfb",
+      "bytes": 103584
+    },
+    "Weekly Hospital Respiratory Dat.parquet": {
+      "sha256": "25d13774e5fc08247a7df5bf3160a0c01bc08420bea956bbc1b6886fbbd0d3b2",
+      "bytes": 9488338
+    },
+    "derived/Admission.csv": {
+      "sha256": "3e0556a3c51f16553aa57c2493c58f45ee966753d2de537744171833cf1b2b4d",
+      "bytes": 3479
+    },
+    "derived/Emphasis.csv": {
+      "sha256": "7ae410d7643044fbd20eb868d0a0616078a77b1664ca1036f26d7c1947d1ae8c",
+      "bytes": 10102
+    },
+    "derived/Feeds.csv": {
+      "sha256": "32f517355ab479f456ab0597095f78f9c54a669d9b91f7e05d012e6471856b74",
+      "bytes": 461
+    },
+    "derived/Final_Baseline.csv": {
+      "sha256": "931e34d054c965222237244edfab559d259fe5b8412b72edb78ec300439b112d",
+      "bytes": 331
+    },
+    "derived/Final_Expected.csv": {
+      "sha256": "8c54a11a6a8d55f52de0920129df98f415547fe07c95c793376e38e864929f84",
+      "bytes": 334
+    },
+    "derived/Historical_Stats.csv": {
+      "sha256": "867a536d5272bd64adb8684b5c4f09dd1fc4ed1e587c22dfd6da65f7c9f096b2",
+      "bytes": 868
+    },
+    "derived/Iterations.csv": {
+      "sha256": "da572dd3955443184bf1e40e782b379afe0ef75ed8df58c6dd82955bdcaf24f5",
+      "bytes": 100957
+    },
+    "derived/Limit_Overrides.csv": {
+      "sha256": "cb038c4bccaf8ffd25e820fccdc3cacb92952cfbf49133197f4831426567352a",
+      "bytes": 1605
+    },
+    "derived/Manifest.csv": {
+      "sha256": "afea787d0d394aed458050943c10687c022e13335d7ca7ce89c8618c781bf77b",
+      "bytes": 162
+    },
+    "derived/Probabilities.csv": {
+      "sha256": "8697341ab71c7ba4ab5bee95fd89cc6be5b5bd9373fbac444892cf26bb72b4fa",
+      "bytes": 2151
+    },
+    "derived/Profiles.csv": {
+      "sha256": "1954f7297208ca630b1eecb47f061e9f6d90db3b5d254817129fa5fee526c09c",
+      "bytes": 9047
+    },
+    "derived/Second_Order_Baseline.csv": {
+      "sha256": "4852b1658f71cb4653fa782a144989564ee74c8648e2b60b93253368d3d810b7",
+      "bytes": 288
+    },
+    "derived/Second_Order_Expected.csv": {
+      "sha256": "cb784b68b404ee82f9d6c69568057010acc29720d14a9c68e7f23088dee0b8a5",
+      "bytes": 730
+    },
+    "derived/Settings.csv": {
+      "sha256": "1c57777d153023d3c0bce438ffe1bc34aa3f988bf443c980ff2b81c47b5084d6",
+      "bytes": 422
+    },
+    "derived/Stability.csv": {
+      "sha256": "5f80a93f85662fe67dafed4a34216d8dc9ab79f65ad3ad336f79995c09cf98e1",
+      "bytes": 2611
+    },
+    "derived/Stratifications.csv": {
+      "sha256": "aba1d62a3d290ac4a19e2513f00dd768a216d2f1a55229fedbe059d47fbf9b11",
+      "bytes": 42342
+    },
+    "derived/Typology.csv": {
+      "sha256": "3db3dd5e1fb77ec4b9501d0a3d0a576219e3e38cb38b77bb883da5f8bf12e09d",
+      "bytes": 4002
+    },
+    "derived/update_log.csv": {
+      "sha256": "ef654107bb9468c141ad25607de98e8df1ea3020c6aa97af35e874192ba73112",
+      "bytes": 2341
+    }
+  }
+}
