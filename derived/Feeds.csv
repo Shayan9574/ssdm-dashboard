@@ -1,0 +1,8 @@
+Feed,Source,Records,Latest observation
+Weekly Hospital Respiratory Dat,local parquet,22244,2026-12-12
+NSSP Emergency Department Visit,local parquet,11492,2026-12-19
+Percent of Tests Positive for V,local parquet,660,2026-12-12
+CDC Wastewater Data for SARS-Co,local parquet,21831,2026-12-14
+CDC Epidemic Trends and Rt,local parquet,20443,2026-12-15
+RESP-NET Rates and Clinical Dat,local parquet,54274,2026-12-19
+NNDSS Weekly Data,local parquet,90650,2026 week 50

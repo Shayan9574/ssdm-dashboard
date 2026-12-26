@@ -1,0 +1,33 @@
+Disease,Baseline rank,Baseline tier,R (expected rank),Phi (top tier prob.),sigma (dispersion),SI (stability),Quadrant,Agent
+Influenza,1.0,1,1.5366780504981206,0.7781562524636715,1.031651315797236,0.31223245613517603,Conditionally critical,A1
+Meningococcal Disease (Meningitis),2.0,1,1.8684117915530918,0.9097444609105796,0.5429399874972206,0.6380400083351863,Conditionally critical,A1
+COVID-19,3.0,2,3.0385976530214447,0.0,0.46649646556166074,0.6890023562922262,Latent risk,A1
+Respiratory Syncytial Virus (RSV),4.0,2,3.5563125049273427,0.0,0.8309731625398411,0.44601789164010597,Latent risk,A1
+COVID-19,1.0,1,1.0902555390894204,0.9097444609105796,0.28654751220888053,0.8089683251940797,Structural priority,A2
+Respiratory Syncytial Virus (RSV),2.0,1,2.0902555390894206,0.9097444609105796,0.2865475122088806,0.8089683251940796,Structural priority,A2
+Influenza,3.0,1,2.819488921821159,1.0,0.5730950244177611,0.6179366503881594,Latent risk,A2
+Meningococcal Disease (Meningitis),4.0,2,4.0,0.0,0.0,1.0,Stable low priority,A2
+Meningococcal Disease (Meningitis),1.0,1,1.1805110781788408,0.9097444609105796,0.5730950244177611,0.6179366503881594,Conditionally critical,A3
+Respiratory Syncytial Virus (RSV),2.0,1,2.0,0.8296381390681622,0.0,1.0,Structural priority,A3
+Influenza,3.0,2,2.819488921821159,0.09025553908942045,0.5730950244177611,0.6179366503881594,Latent risk,A3
+COVID-19,4.0,3,4.0,0.0,0.0,1.0,Stable low priority,A3
+Respiratory Syncytial Virus (RSV),1.0,1,1.2577063842217302,0.8711468078891349,0.6700747629741195,0.5532834913505871,Conditionally critical,A4
+Meningococcal Disease (Meningitis),2.0,1,1.871146807889135,0.9070094445745366,0.33503738148705975,0.7766417456752935,Structural priority,A4
+Influenza,3.0,2,2.871146807889135,0.0,0.33503738148705975,0.7766417456752935,Stable low priority,A4
+COVID-19,4.0,3,4.0,0.0,0.0,1.0,Stable low priority,A4
+Meningococcal Disease (Meningitis),1.0,1,1.0,1.0,0.0,1.0,Structural priority,A5
+Influenza,2.0,2,2.0,0.0,0.0,1.0,Structural priority,A5
+Respiratory Syncytial Virus (RSV),3.0,3,3.0,0.0,0.0,1.0,Stable low priority,A5
+COVID-19,4.0,4,4.0,0.0,0.0,1.0,Stable low priority,A5
+Respiratory Syncytial Virus (RSV),1.0,1,1.3563429717827646,0.7366475836426988,0.6444716976677248,0.5703522015548501,Conditionally critical,A6
+Influenza,2.0,1,1.7366475836426987,0.8711468078891349,0.4404519510185781,0.7063653659876146,Structural priority,A6
+COVID-19,3.0,2,3.0358626366854016,0.0,0.46963562346387167,0.6869095843574189,Latent risk,A6
+Meningococcal Disease (Meningitis),4.0,3,3.871146807889135,0.0,0.33503738148705975,0.7766417456752935,Stable low priority,A6
+COVID-19,2.0,1,2.0,1.0,0.0,1.0,Structural priority,A7
+Influenza,2.0,1,2.0,1.0,0.0,1.0,Structural priority,A7
+Respiratory Syncytial Virus (RSV),2.0,1,2.0,1.0,0.0,1.0,Structural priority,A7
+Meningococcal Disease (Meningitis),4.0,2,4.0,0.0,0.0,1.0,Stable low priority,A7
+COVID-19,1.0,1,1.0,1.0,0.0,1.0,Structural priority,A8
+Influenza,2.0,2,2.0,0.0,0.0,1.0,Structural priority,A8
+Respiratory Syncytial Virus (RSV),3.0,3,3.0,0.0,0.0,1.0,Stable low priority,A8
+Meningococcal Disease (Meningitis),4.0,4,4.0,0.0,0.0,1.0,Stable low priority,A8

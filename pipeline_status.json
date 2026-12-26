@@ -1,0 +1,100 @@
+{
+  "last_sync_timestamp": "2026-12-26 18:07 UTC",
+  "overall_status": "Partial",
+  "total_records": 221594,
+  "feeds": {
+    "Weekly Hospital Respiratory Data": {
+      "sheet": "Weekly Hospital Respiratory Dat",
+      "dataset_id": "ua7e-t2fy",
+      "network": "CDC NHSN",
+      "status": "Healthy",
+      "records": 22244,
+      "metrics": "Hospital admissions per 100k, ICU share, occupancy",
+      "error": null
+    },
+    "Emergency Department Visits": {
+      "sheet": "NSSP Emergency Department Visit",
+      "dataset_id": "rdmq-nq56",
+      "network": "CDC NSSP",
+      "status": "Healthy",
+      "records": 11492,
+      "metrics": "ED syndromic visit share (%)",
+      "error": null
+    },
+    "Viral Test Positivity": {
+      "sheet": "Percent of Tests Positive for V",
+      "dataset_id": "seuz-s2cv",
+      "network": "CDC NREVSS",
+      "status": "Healthy",
+      "records": 660,
+      "metrics": "PCR test positivity (%), national",
+      "error": null
+    },
+    "SARS-CoV-2 Wastewater": {
+      "sheet": "CDC Wastewater Data for SARS-Co",
+      "dataset_id": "j9g8-acpt",
+      "network": "CDC NWSS",
+      "status": "Healthy",
+      "records": 21831,
+      "metrics": "Sewershed concentration (copies/L), Michigan sewersheds",
+      "error": null
+    },
+    "Epidemic Trends and Rt": {
+      "sheet": "CDC Epidemic Trends and Rt",
+      "dataset_id": "5dqz-y4ea",
+      "network": "CDC CFA",
+      "status": "Failed, previous data kept",
+      "records": 20443,
+      "metrics": "Effective reproduction number, growth probability",
+      "error": "no records returned"
+    },
+    "RESP-NET Hospitalization Rates": {
+      "sheet": "RESP-NET Rates and Clinical Dat",
+      "dataset_id": "kvib-3txy",
+      "network": "CDC RESP-NET",
+      "status": "Healthy",
+      "records": 54274,
+      "metrics": "Weekly hospitalization rates per 100k by age",
+      "error": null
+    },
+    "Weekly Notifiable Diseases (NNDSS)": {
+      "sheet": "NNDSS Weekly Data",
+      "dataset_id": "x9gk-5huc",
+      "network": "CDC NNDSS",
+      "status": "Healthy",
+      "records": 90650,
+      "metrics": "Meningococcal cases",
+      "error": null
+    }
+  },
+  "files": {
+    "CDC Epidemic Trends and Rt.parquet": {
+      "sha256": "f147b6b079e75aeac4507070dab23f5f6e87a2e208043951a38b761bc2ff52b7",
+      "bytes": 253749
+    },
+    "CDC Wastewater Data for SARS-Co.parquet": {
+      "sha256": "b1970c9384948d8991a9971107bfa2e1a9475730bb7f0a406201d5523460399a",
+      "bytes": 2619014
+    },
+    "NNDSS Weekly Data.parquet": {
+      "sha256": "8efc4d0a220ab7093431956abb0c1eda9d95d7bf1ad482d4b3bab2919d02d812",
+      "bytes": 642046
+    },
+    "NSSP Emergency Department Visit.parquet": {
+      "sha256": "1dbacb12aa92e84911d008a8ff3c5a210ece98ea3584a8fdc64f4d31d3daf1e5",
+      "bytes": 168554
+    },
+    "Percent of Tests Positive for V.parquet": {
+      "sha256": "68a9e8ce484dd620ee2cf6293ffd23b797991037bd4f48af2a3f02bf135981bd",
+      "bytes": 5690
+    },
+    "RESP-NET Rates and Clinical Dat.parquet": {
+      "sha256": "d967812aa39ed55da4c36a20112bda10e6774b1ec0e25ee722b166d9928bbc4b",
+      "bytes": 105459
+    },
+    "Weekly Hospital Respiratory Dat.parquet": {
+      "sha256": "4c7325b1160a85e018c4441605aace73ad3ee4f214e4ec85f44b7d50106bc7ad",
+      "bytes": 9550854
+    }
+  }
+}

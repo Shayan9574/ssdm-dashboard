@@ -1,0 +1,353 @@
+Agent,Environment,Disease,Tier,Rank,S_i,K_i at the iteration forming its tier,Target,Weights,Limits
+A1,Baseline,Influenza,1,1.0,0.0,0.5875646612488716,True,default,default
+A1,Baseline,Meningococcal Disease (Meningitis),1,2.0,0.9499712478435881,0.5,False,default,default
+A1,Baseline,COVID-19,2,3.0,0.0,0.43341708542713564,True,default,default
+A1,Baseline,Respiratory Syncytial Virus (RSV),2,4.0,0.9999999999999998,0.42857142857142855,False,default,default
+A1,S1,Influenza,1,1.0,0.0,0.6082958796787996,True,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S1,COVID-19,2,2.0,0.0,0.41248085530035955,True,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S1,Meningococcal Disease (Meningitis),2,3.0,1.0,0.3895745072757414,False,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S1,Respiratory Syncytial Virus (RSV),3,4.0,0.0,0.6109798057145166,True,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S2,Influenza,1,1.0,0.0,0.5052073455013005,True,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S2,Meningococcal Disease (Meningitis),1,2.0,0.9201760176391928,0.5,False,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S2,COVID-19,2,3.0,0.0,0.34051463641063473,True,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S2,Respiratory Syncytial Virus (RSV),2,4.0,1.0,0.32380189494882294,False,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S3,Influenza,1,1.0,0.0,0.5875646612488716,True,data derived emphasis on default baseline weights,default
+A1,S3,Meningococcal Disease (Meningitis),1,2.0,0.9499712478435881,0.5,False,data derived emphasis on default baseline weights,default
+A1,S3,COVID-19,2,3.0,0.0,0.43341708542713564,True,data derived emphasis on default baseline weights,default
+A1,S3,Respiratory Syncytial Virus (RSV),2,4.0,0.9999999999999998,0.42857142857142855,False,data derived emphasis on default baseline weights,default
+A1,S4,Influenza,1,1.0,0.0,0.5875646612488716,True,data derived emphasis on default baseline weights,default
+A1,S4,Meningococcal Disease (Meningitis),1,2.0,0.9499712478435881,0.5,False,data derived emphasis on default baseline weights,default
+A1,S4,COVID-19,2,3.0,0.0,0.43341708542713564,True,data derived emphasis on default baseline weights,default
+A1,S4,Respiratory Syncytial Virus (RSV),2,4.0,0.9999999999999998,0.42857142857142855,False,data derived emphasis on default baseline weights,default
+A1,S5,Influenza,1,1.0,0.0,0.4330069357430284,True,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S5,Meningococcal Disease (Meningitis),1,2.0,0.9499712478435881,0.5,False,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S5,COVID-19,2,3.0,0.0,0.30742459351762746,True,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S5,Respiratory Syncytial Virus (RSV),2,4.0,0.9999999999999998,0.325183599660479,False,data derived emphasis on default baseline weights,default; scenario tightening on 3 criterion(a)
+A1,S6,Meningococcal Disease (Meningitis),1,1.0,0.0,0.7024029574861367,True,data derived emphasis on default baseline weights,default
+A1,S6,Respiratory Syncytial Virus (RSV),2,2.0,0.0,0.5884984025559105,True,data derived emphasis on default baseline weights,default
+A1,S6,COVID-19,3,3.0,0.0,0.6405206215509729,True,data derived emphasis on default baseline weights,default
+A1,S6,Influenza,4,4.0,0.0,0.4115015974440895,True,data derived emphasis on default baseline weights,default
+A1,S7,Meningococcal Disease (Meningitis),1,1.0,0.0,0.6470588235294118,True,data derived emphasis on default baseline weights,default
+A1,S7,Respiratory Syncytial Virus (RSV),2,2.0,0.0,0.5384615384615385,True,data derived emphasis on default baseline weights,default
+A1,S7,Influenza,2,3.0,0.9143382521788591,0.4303294418679034,False,data derived emphasis on default baseline weights,default
+A1,S7,COVID-19,3,4.0,0.0,0.7692307692307693,True,data derived emphasis on default baseline weights,default
+A1,S8,Influenza,1,1.0,0.0,0.5875646612488716,True,data derived emphasis on default baseline weights,default
+A1,S8,Meningococcal Disease (Meningitis),1,2.0,0.9499712478435881,0.5,False,data derived emphasis on default baseline weights,default
+A1,S8,COVID-19,2,3.0,0.0,0.43341708542713564,True,data derived emphasis on default baseline weights,default
+A1,S8,Respiratory Syncytial Virus (RSV),2,4.0,0.9999999999999998,0.42857142857142855,False,data derived emphasis on default baseline weights,default
+A1,S9,Influenza,1,1.0,0.0,0.5875646612488716,True,data derived emphasis on default baseline weights,default
+A1,S9,Meningococcal Disease (Meningitis),1,2.0,0.9499712478435881,0.5,False,data derived emphasis on default baseline weights,default
+A1,S9,COVID-19,2,3.0,0.0,0.43341708542713564,True,data derived emphasis on default baseline weights,default
+A1,S9,Respiratory Syncytial Virus (RSV),2,4.0,0.9999999999999998,0.42857142857142855,False,data derived emphasis on default baseline weights,default
+A1,ST1,Influenza,1,1.0,0.0,0.5875646612488716,True,data derived emphasis on default baseline weights,default
+A1,ST1,Meningococcal Disease (Meningitis),1,2.0,0.9499712478435881,0.5,False,data derived emphasis on default baseline weights,default
+A1,ST1,COVID-19,2,3.0,0.0,0.43341708542713564,True,data derived emphasis on default baseline weights,default
+A1,ST1,Respiratory Syncytial Virus (RSV),2,4.0,0.9999999999999998,0.42857142857142855,False,data derived emphasis on default baseline weights,default
+A2,Baseline,COVID-19,1,1.0,0.0,0.5674410575120844,True,default,default
+A2,Baseline,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,default,default
+A2,Baseline,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,default,default
+A2,Baseline,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,default,default
+A2,S1,Influenza,1,1.0,0.0,0.7333178145754224,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S1,COVID-19,2,2.0,0.0,0.5827788312088465,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S1,Respiratory Syncytial Virus (RSV),3,3.0,0.0,0.3791348315863658,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S1,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S2,COVID-19,1,1.0,0.0,0.5674410575120844,True,data derived emphasis on default baseline weights,default
+A2,S2,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default
+A2,S2,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default
+A2,S2,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A2,S3,COVID-19,1,1.0,0.0,0.511730649327514,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S3,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S3,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S3,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A2,S4,COVID-19,1,1.0,0.0,0.5743824654127474,True,data derived emphasis on default baseline weights,default
+A2,S4,Respiratory Syncytial Virus (RSV),1,2.0,0.6096269682192017,0.4254292881970288,False,data derived emphasis on default baseline weights,default
+A2,S4,Influenza,1,3.0,0.7005111654827352,0.48120157012801273,False,data derived emphasis on default baseline weights,default
+A2,S4,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A2,S5,COVID-19,1,1.0,0.0,0.5674410575120844,True,data derived emphasis on default baseline weights,default
+A2,S5,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default
+A2,S5,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default
+A2,S5,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A2,S6,COVID-19,1,1.0,0.0,0.5674410575120844,True,data derived emphasis on default baseline weights,default
+A2,S6,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default
+A2,S6,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default
+A2,S6,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A2,S7,COVID-19,1,1.0,0.0,0.5674410575120844,True,data derived emphasis on default baseline weights,default
+A2,S7,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default
+A2,S7,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default
+A2,S7,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A2,S8,COVID-19,1,1.0,0.0,0.5674410575120844,True,data derived emphasis on default baseline weights,default
+A2,S8,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default
+A2,S8,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default
+A2,S8,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A2,S9,COVID-19,1,1.0,0.0,0.5674410575120844,True,data derived emphasis on default baseline weights,default
+A2,S9,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default
+A2,S9,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default
+A2,S9,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A2,ST1,COVID-19,1,1.0,0.0,0.5674410575120844,True,data derived emphasis on default baseline weights,default
+A2,ST1,Respiratory Syncytial Virus (RSV),1,2.0,0.6066181047405438,0.42619809270883624,False,data derived emphasis on default baseline weights,default
+A2,ST1,Influenza,1,3.0,0.6946499196651412,0.49061908545835436,False,data derived emphasis on default baseline weights,default
+A2,ST1,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A3,Baseline,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,default,default
+A3,Baseline,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.5614448236665986,False,default,default
+A3,Baseline,Influenza,2,3.0,0.0,1.0,True,default,default
+A3,Baseline,COVID-19,3,4.0,0.0,0.6666666666666666,True,default,default
+A3,S1,Influenza,1,1.0,0.0,0.5822736878543326,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A3,S1,Respiratory Syncytial Virus (RSV),2,2.0,0.0,0.32582143332701174,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A3,S1,Meningococcal Disease (Meningitis),3,3.0,0.0,0.21654846335697397,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A3,S1,COVID-19,4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A3,S2,Meningococcal Disease (Meningitis),1,1.0,0.0,0.7977810650887575,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S2,Respiratory Syncytial Virus (RSV),2,2.0,0.0,0.5,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S2,Influenza,3,3.0,0.0,0.6851001606115307,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S2,COVID-19,4,4.0,0.0,0.1124825146054472,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S3,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default
+A3,S3,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.5614448236665986,False,data derived emphasis on default baseline weights,default
+A3,S3,Influenza,2,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A3,S3,COVID-19,3,4.0,0.0,0.6666666666666666,True,data derived emphasis on default baseline weights,default
+A3,S4,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S4,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.3403231396928214,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S4,Influenza,2,3.0,0.0,0.7485166708433674,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S4,COVID-19,3,4.0,0.0,0.32280409197319054,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S5,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S5,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.34864864864864864,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S5,Influenza,2,3.0,0.0,0.7634601799809587,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S5,COVID-19,3,4.0,0.0,0.3333333333333333,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A3,S6,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default
+A3,S6,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.5614448236665986,False,data derived emphasis on default baseline weights,default
+A3,S6,Influenza,2,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A3,S6,COVID-19,3,4.0,0.0,0.6666666666666666,True,data derived emphasis on default baseline weights,default
+A3,S7,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default
+A3,S7,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.5614448236665986,False,data derived emphasis on default baseline weights,default
+A3,S7,Influenza,2,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A3,S7,COVID-19,3,4.0,0.0,0.6666666666666666,True,data derived emphasis on default baseline weights,default
+A3,S8,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default
+A3,S8,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.5614448236665986,False,data derived emphasis on default baseline weights,default
+A3,S8,Influenza,2,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A3,S8,COVID-19,3,4.0,0.0,0.6666666666666666,True,data derived emphasis on default baseline weights,default
+A3,S9,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default
+A3,S9,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.5614448236665986,False,data derived emphasis on default baseline weights,default
+A3,S9,Influenza,2,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A3,S9,COVID-19,3,4.0,0.0,0.6666666666666666,True,data derived emphasis on default baseline weights,default
+A3,ST1,Meningococcal Disease (Meningitis),1,1.0,0.0,0.5,True,data derived emphasis on default baseline weights,default
+A3,ST1,Respiratory Syncytial Virus (RSV),1,2.0,0.8773584905660377,0.5614448236665986,False,data derived emphasis on default baseline weights,default
+A3,ST1,Influenza,2,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A3,ST1,COVID-19,3,4.0,0.0,0.6666666666666666,True,data derived emphasis on default baseline weights,default
+A4,Baseline,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,default,default
+A4,Baseline,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,default,default
+A4,Baseline,Influenza,2,3.0,0.0,0.7500000000000001,True,default,default
+A4,Baseline,COVID-19,3,4.0,0.0,0.4,True,default,default
+A4,S1,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,S1,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,S1,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,S1,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A4,S2,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,S2,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,S2,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,S2,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A4,S3,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,S3,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,S3,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,S3,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A4,S4,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,S4,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,S4,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,S4,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A4,S5,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,S5,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,S5,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,S5,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A4,S6,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.6868534380767592,True,data derived emphasis on default baseline weights,default
+A4,S6,Meningococcal Disease (Meningitis),2,2.0,0.0,0.9093322606596943,True,data derived emphasis on default baseline weights,default
+A4,S6,Influenza,3,3.0,0.0,0.75,True,data derived emphasis on default baseline weights,default
+A4,S6,COVID-19,4,4.0,0.0,0.2590506838294449,True,data derived emphasis on default baseline weights,default
+A4,S7,Meningococcal Disease (Meningitis),1,1.0,0.0,0.6733333333333333,True,data derived emphasis on default baseline weights,default
+A4,S7,Influenza,2,2.0,0.0,0.7681818181818182,True,data derived emphasis on default baseline weights,default
+A4,S7,Respiratory Syncytial Virus (RSV),3,3.0,0.0,0.6333333333333333,True,data derived emphasis on default baseline weights,default
+A4,S7,COVID-19,4,4.0,0.0,0.3666666666666667,True,data derived emphasis on default baseline weights,default
+A4,S8,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,S8,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,S8,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,S8,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A4,S9,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,S9,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,S9,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,S9,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A4,ST1,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.5164705882352941,True,data derived emphasis on default baseline weights,default
+A4,ST1,Meningococcal Disease (Meningitis),1,2.0,0.6529483135161369,0.5800000000000001,False,data derived emphasis on default baseline weights,default
+A4,ST1,Influenza,2,3.0,0.0,0.7500000000000001,True,data derived emphasis on default baseline weights,default
+A4,ST1,COVID-19,3,4.0,0.0,0.4,True,data derived emphasis on default baseline weights,default
+A5,Baseline,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,default,default
+A5,Baseline,Influenza,2,2.0,0.0,0.8600000000000001,True,default,default
+A5,Baseline,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,default,default
+A5,Baseline,COVID-19,4,4.0,0.0,0.2,True,default,default
+A5,S1,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S1,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S1,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S1,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S2,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S2,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S2,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S2,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S3,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S3,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S3,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S3,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S4,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S4,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S4,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S4,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S5,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S5,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S5,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S5,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S6,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S6,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S6,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S6,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S7,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S7,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S7,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S7,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S8,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S8,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S8,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S8,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,S9,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,S9,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,S9,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,S9,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A5,ST1,Meningococcal Disease (Meningitis),1,1.0,0.0,0.9761363636363635,True,data derived emphasis on default baseline weights,default
+A5,ST1,Influenza,2,2.0,0.0,0.8600000000000001,True,data derived emphasis on default baseline weights,default
+A5,ST1,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A5,ST1,COVID-19,4,4.0,0.0,0.2,True,data derived emphasis on default baseline weights,default
+A6,Baseline,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.6531121020429327,True,default,default
+A6,Baseline,Influenza,1,2.0,0.6694096679358988,0.652752314386045,False,default,default
+A6,Baseline,COVID-19,2,3.0,0.0,0.8,True,default,default
+A6,Baseline,Meningococcal Disease (Meningitis),3,4.0,0.0,0.3333333333333333,True,default,default
+A6,S1,Influenza,1,1.0,0.0,0.6534320665837184,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S1,Respiratory Syncytial Virus (RSV),2,2.0,0.0,0.3710752863360981,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S1,COVID-19,2,3.0,0.8211393615169464,0.35023804785610607,False,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S1,Meningococcal Disease (Meningitis),3,4.0,0.0,0.12142099681866383,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S2,Influenza,1,1.0,0.0,0.6149634479617483,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S2,Respiratory Syncytial Virus (RSV),2,2.0,0.0,0.25761889006115446,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S2,COVID-19,2,3.0,0.9377094869690196,0.2050486299866655,False,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S2,Meningococcal Disease (Meningitis),3,4.0,0.0,0.3333333333333333,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S3,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.6531121020429327,True,data derived emphasis on default baseline weights,default
+A6,S3,Influenza,1,2.0,0.6694096679358988,0.652752314386045,False,data derived emphasis on default baseline weights,default
+A6,S3,COVID-19,2,3.0,0.0,0.8,True,data derived emphasis on default baseline weights,default
+A6,S3,Meningococcal Disease (Meningitis),3,4.0,0.0,0.3333333333333333,True,data derived emphasis on default baseline weights,default
+A6,S4,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.6531121020429327,True,data derived emphasis on default baseline weights,default
+A6,S4,Influenza,1,2.0,0.6694096679358988,0.652752314386045,False,data derived emphasis on default baseline weights,default
+A6,S4,COVID-19,2,3.0,0.0,0.8,True,data derived emphasis on default baseline weights,default
+A6,S4,Meningococcal Disease (Meningitis),3,4.0,0.0,0.3333333333333333,True,data derived emphasis on default baseline weights,default
+A6,S5,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.508527873752046,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S5,Influenza,1,2.0,0.6694096679358988,0.5236260498423444,False,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S5,COVID-19,2,3.0,0.0,0.4,True,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S5,Meningococcal Disease (Meningitis),2,4.0,1.0,0.3333333333333333,False,data derived emphasis on default baseline weights,default; scenario tightening on 2 criterion(a)
+A6,S6,Influenza,1,1.0,0.0,0.8659056220314651,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A6,S6,COVID-19,2,2.0,0.0,0.46236968852192895,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A6,S6,Respiratory Syncytial Virus (RSV),3,3.0,0.0,0.5190421062717969,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A6,S6,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A6,S7,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.7398340765321995,True,data derived emphasis on default baseline weights,default
+A6,S7,Influenza,2,2.0,0.0,0.615,True,data derived emphasis on default baseline weights,default
+A6,S7,Meningococcal Disease (Meningitis),2,3.0,0.8601142373627207,0.5714285714285714,False,data derived emphasis on default baseline weights,default
+A6,S7,COVID-19,3,4.0,0.0,0.6,True,data derived emphasis on default baseline weights,default
+A6,S8,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.6531121020429327,True,data derived emphasis on default baseline weights,default
+A6,S8,Influenza,1,2.0,0.6694096679358988,0.652752314386045,False,data derived emphasis on default baseline weights,default
+A6,S8,COVID-19,2,3.0,0.0,0.8,True,data derived emphasis on default baseline weights,default
+A6,S8,Meningococcal Disease (Meningitis),3,4.0,0.0,0.3333333333333333,True,data derived emphasis on default baseline weights,default
+A6,S9,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.6531121020429327,True,data derived emphasis on default baseline weights,default
+A6,S9,Influenza,1,2.0,0.6694096679358988,0.652752314386045,False,data derived emphasis on default baseline weights,default
+A6,S9,COVID-19,2,3.0,0.0,0.8,True,data derived emphasis on default baseline weights,default
+A6,S9,Meningococcal Disease (Meningitis),3,4.0,0.0,0.3333333333333333,True,data derived emphasis on default baseline weights,default
+A6,ST1,Respiratory Syncytial Virus (RSV),1,1.0,0.0,0.6531121020429327,True,data derived emphasis on default baseline weights,default
+A6,ST1,Influenza,1,2.0,0.6694096679358988,0.652752314386045,False,data derived emphasis on default baseline weights,default
+A6,ST1,COVID-19,2,3.0,0.0,0.8,True,data derived emphasis on default baseline weights,default
+A6,ST1,Meningococcal Disease (Meningitis),3,4.0,0.0,0.3333333333333333,True,data derived emphasis on default baseline weights,default
+A7,Baseline,COVID-19,1,2.0,0.0,0.3,True,default,default
+A7,Baseline,Influenza,1,2.0,0.0,0.3,False,default,default
+A7,Baseline,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,default,default
+A7,Baseline,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,default,default
+A7,S1,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,S1,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S1,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S1,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A7,S2,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,S2,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S2,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S2,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A7,S3,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S3,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S3,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S3,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S4,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S4,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S4,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S4,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default; scenario tightening on 1 criterion(a)
+A7,S5,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,S5,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S5,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S5,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A7,S6,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,S6,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S6,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S6,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A7,S7,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,S7,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S7,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S7,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A7,S8,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,S8,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S8,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S8,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A7,S9,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,S9,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S9,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,S9,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A7,ST1,COVID-19,1,2.0,0.0,0.3,True,data derived emphasis on default baseline weights,default
+A7,ST1,Influenza,1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,ST1,Respiratory Syncytial Virus (RSV),1,2.0,0.0,0.3,False,data derived emphasis on default baseline weights,default
+A7,ST1,Meningococcal Disease (Meningitis),2,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,Baseline,COVID-19,1,1.0,0.0,1.0,True,default,default
+A8,Baseline,Influenza,2,2.0,0.0,0.9999999999999998,True,default,default
+A8,Baseline,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,default,default
+A8,Baseline,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,default,default
+A8,S1,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S1,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S1,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S1,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S2,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S2,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S2,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S2,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S3,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S3,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S3,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S3,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S4,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S4,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S4,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S4,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S5,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S5,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S5,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S5,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S6,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S6,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S6,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S6,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S7,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S7,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S7,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S7,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S8,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S8,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S8,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S8,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,S9,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S9,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,S9,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,S9,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
+A8,ST1,COVID-19,1,1.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,ST1,Influenza,2,2.0,0.0,0.9999999999999998,True,data derived emphasis on default baseline weights,default
+A8,ST1,Respiratory Syncytial Virus (RSV),3,3.0,0.0,1.0,True,data derived emphasis on default baseline weights,default
+A8,ST1,Meningococcal Disease (Meningitis),4,4.0,0.0,0.0,True,data derived emphasis on default baseline weights,default
